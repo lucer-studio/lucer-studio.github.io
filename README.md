@@ -1,8 +1,8 @@
-# Lucer Studio - sito ufficiale
+﻿# Lucer Studio - sito ufficiale
 
 Sito vetrina statico di **Lucer Studio** con la pagina prodotto di **Lucer Wallpaper**.
 
-- URL: <https://lucer-studio.github.io/>
+- URL: <https://kq118.github.io/lucer-studio/>
 - Hosting: GitHub Pages (deploy automatico a ogni push su `main`)
 - Nessun build step: solo HTML, CSS e JavaScript
 
@@ -48,7 +48,7 @@ Il pulsante "Scarica per Windows" in locale usa `downloads/LucerWallpaper-Setup.
 "ultima release", valido per tutte le versioni:
 
 ```
-https://github.com/lucer-studio/lucer-studio.github.io/releases/latest/download/LucerWallpaper-Setup.exe
+https://github.com/lucer-studio/kq118.github.io/lucer-studio/releases/latest/download/LucerWallpaper-Setup.exe
 ```
 
 Quando esce una nuova versione basta caricare il nuovo setup nella nuova Release
