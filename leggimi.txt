@@ -1,0 +1,37 @@
+LUCER STUDIO — SITO VETRINA
+===========================
+
+APERTURA
+1. Estrai tutto il contenuto dello ZIP.
+2. Apri index.html con Chrome, Edge o Firefox.
+3. Per pubblicarlo online, carica l'intera cartella mantenendo la struttura dei file.
+
+CONTENUTO
+- index.html       struttura e testi del sito
+- styles.css       grafica, layout responsive e animazioni
+- script.js        menu, animazioni, finestra progetto e nome del prodotto
+- favicon.svg     icona del sito
+- downloads/       pacchetto desktop Lucer Wallpaper 0.5.6
+
+GRAFICA
+I colori del sito sono gli stessi dell'app (fondo #0a0c11, superfici blu notte,
+accento #5886ff, testo #e8ecf5). Sono definiti all'inizio di styles.css nel
+blocco :root: per cambiarli basta agire su quelle variabili.
+All'apertura il sito mostra la schermata "LUCER / STUDIO" con lo stesso carattere
+serif dell'app (Georgia), il filetto e la barra di caricamento blu: si dissolve da
+sola dopo circa 3 secondi, oppure subito con un clic o un tasto. Chi ha attivato
+"riduci movimento" nel sistema non la vede.
+
+NOME DELL'APP
+Il nome mostrato nella pagina è definito all'inizio di script.js nella costante
+PRODUCT_NAME. Il nome dello studio resta separato: LUCER STUDIO.
+
+APP DESKTOP PRESENTATA
+Il pacchetto incluso è Lucer Wallpaper 0.5.6 per Windows 10/11 64-bit.
+Il README originale dell'app è incluso nello ZIP scaricabile.
+Per l'avvio, estrarre il pacchetto e lasciare mpv.exe nella stessa cartella
+di lucer-wallpaper.exe.
+
+NOTA
+Le immagini dell'interfaccia e del paesaggio voxel presenti sul sito sono
+illustrazioni CSS concettuali, non screenshot acquisiti dall'app o dal gioco.

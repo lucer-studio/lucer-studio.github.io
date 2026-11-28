@@ -1,0 +1,9 @@
+# Pacchetto distribuibile: va caricato come asset di una Release GitHub.
+# 49 MB nel repository appesantiscono la storia git e Pages non li serve bene.
+downloads/
+*.zip
+
+# File di sistema
+Thumbs.db
+desktop.ini
+.DS_Store

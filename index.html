@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0c11">
+  <meta name="description" content="Lucer Studio crea software desktop e videogiochi indipendenti. Lucer Wallpaper porta sfondi animati, video e immagini sul desktop di Windows.">
+  <meta property="og:title" content="Lucer Studio — Software desktop e videogiochi indipendenti">
+  <meta property="og:description" content="Software desktop e mondi da esplorare. Scopri Lucer Wallpaper, l'app per sfondi animati su Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lucer Studio">
+  <title>Lucer Studio — Software desktop e videogiochi indipendenti</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Schermata d'apertura: richiama l'intro dell'app, poi si dissolve. -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-stage">
+      <p class="splash-logo">LUCER</p>
+      <p class="splash-sub">STUDIO</p>
+      <span class="splash-rule"></span>
+      <div class="splash-bar"><i></i></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="header" id="top">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Lucer Studio, homepage">
+        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 44 44"><rect x="2" y="2" width="40" height="40" rx="11"/><path d="M18 13.5 31 22 18 30.5Z"/></svg></span>
+        <span class="brand-name">Lucer <span>Studio</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      <nav class="navigation" id="navigation" aria-label="Navigazione principale">
+        <a href="#app">Prodotto</a>
+        <a href="#features">Funzionalità</a>
+        <a href="#projects">Progetti</a>
+        <a href="#studio">Studio</a>
+        <a class="nav-cta" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <p class="label"><span class="status-dot"></span>Studio digitale indipendente</p>
+        <h1>Il tuo desktop,<br><span class="text-accent">in movimento.</span></h1>
+        <p class="hero-description">Software creato per rendere il computer più personale. Lucer Wallpaper porta sfondi animati, video e immagini direttamente sul desktop di Windows, con un catalogo online integrato.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Scarica per Windows
+          </a>
+          <a class="button button-secondary" href="#app">Scopri il prodotto</a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>Versione</dt><dd>0.5.6</dd></div>
+          <div><dt>Sistema</dt><dd>Windows 10 / 11</dd></div>
+          <div><dt>Architettura</dt><dd>64-bit</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal reveal-late" aria-label="Illustrazione concettuale dell'app per sfondi animati" role="img">
+        <div class="visual-halo"></div>
+        <div class="floating-label label-top"><span class="label-icon">◉</span><span>DESKTOP PERSONALIZZATO</span></div>
+        <div class="desktop-frame">
+          <div class="desktop-top"><div class="window-controls"><i></i><i></i><i></i></div><span class="window-title"><b class="mini-play">▶</b><span data-product-name>Lucer Wallpaper</span></span><span class="window-menu">•••</span></div>
+          <div class="desktop-content">
+            <div class="preview-sidebar"><div class="sidebar-mark">◈</div><span class="side-active">▧</span><span>▤</span><span>⚙</span><div class="sidebar-bottom">?</div></div>
+            <div class="preview-main">
+              <div class="preview-heading"><div><small>LA TUA LIBRERIA</small><strong>Il tuo spazio.</strong></div><span class="add-button">＋</span></div>
+              <div class="wallpaper-grid">
+                <div class="wallpaper-thumb thumb-forest"><span class="thumb-chip">LIVE</span><div class="forest-sun"></div><i class="mountain m-back"></i><i class="mountain m-front"></i><span class="thumb-name">Quiet forest</span></div>
+                <div class="wallpaper-thumb thumb-neon"><span class="thumb-chip">VIDEO</span><div class="neon-ring"></div><div class="neon-line"></div><span class="thumb-name">After hours</span></div>
+              </div>
+              <div class="preview-footer"><span><i class="tiny-status"></i> SFONDO ATTIVO</span><span>AMBIENT DESKTOP <b>ON</b></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-label label-bottom"><span class="sound-wave"><i></i><i></i><i></i><i></i></span><span>IL DESKTOP RESTA ATTIVO</span></div>
+        <div class="visual-index">FIG. 01 <span>—</span> DESKTOP EXPERIENCE</div>
+      </div>
+    </section>
+
+    <!-- PRODOTTO -->
+    <section class="section section-bordered" id="app">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="label">01 — Il prodotto</p>
+          <div class="section-head-grid">
+            <h2><span data-product-name>Lucer Wallpaper</span><br><span class="text-muted">Dai vita al tuo schermo.</span></h2>
+            <div>
+              <p class="lead">Lucer Wallpaper è un'applicazione desktop leggera per usare video, GIF e immagini come sfondo di Windows. Aggiungi i tuoi file oppure esplora il catalogo online integrato.</p>
+              <p class="note">Include l'editor immagine, l'orologio sul desktop, le playlist e il supporto a più monitor.</p>
+            </div>
+          </div>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Piattaforma</dt><dd>Windows desktop</dd></div>
+          <div><dt>Versione attuale</dt><dd>0.5.6</dd></div>
+          <div><dt>Formato</dt><dd>App 64-bit</dd></div>
+          <div><dt>Tipi di sfondo</dt><dd>Video, GIF, immagini</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FUNZIONALITÀ -->
+    <section class="section section-alt" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="label">02 — Funzionalità</p>
+          <div class="section-head-grid">
+            <h2>Il tuo desktop,<br><span class="text-muted">a modo tuo.</span></h2>
+            <p class="lead">Nessuna configurazione complicata: aggiungi i tuoi contenuti e scegli cosa vedere sullo schermo.</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>
+            <h3>Porta i tuoi contenuti</h3>
+            <p>Trascina un video, una GIF o un'immagine nella finestra dell'app per aggiungerli alla tua raccolta.</p>
+            <ul class="feature-list"><li>Video</li><li>GIF animate</li><li>Immagini</li></ul>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5S9.6 5.8 12 3.5Z"/></svg></span>
+            <h3>Esplora online</h3>
+            <p>Immagini da Wallhaven e Wikimedia Commons, video da Mixkit. Le chiavi gratuite di Pexels e Pixabay aggiungono altri risultati.</p>
+            <ul class="feature-list"><li>Wallhaven</li><li>Wikimedia Commons</li><li>Mixkit, Pexels, Pixabay</li></ul>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M18 7h2M4 17h3M12 17h8"/><circle cx="15.5" cy="7" r="2.2"/><circle cx="9.5" cy="17" r="2.2"/></svg></span>
+            <h3>Editor immagine</h3>
+            <p>Ritocca lo sfondo senza uscire dall'app: colore, movimento per video e GIF, effetti. Un solo pulsante salva e applica.</p>
+            <ul class="feature-list"><li>Colore</li><li>Movimento</li><li>Effetti</li></ul>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="11" height="8.5" rx="1.6"/><rect x="12.5" y="10.5" width="9" height="7" rx="1.6"/><path d="M5.5 17.5h4"/></svg></span>
+            <h3>Più monitor</h3>
+            <p>Uno sfondo diverso per ogni schermo, oppure la stessa scena su tutti. L'app riconosce i monitor collegati.</p>
+            <ul class="feature-list"><li>Sfondo per monitor</li><li>Tutti insieme</li><li>Playlist</li></ul>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg></span>
+            <h3>Resta in sottofondo</h3>
+            <p>Chiudendo la finestra, l'app resta nell'area di notifica: sfondo e audio continuano. All'uscita ripristina lo sfondo precedente.</p>
+            <ul class="feature-list"><li>Tray di sistema</li><li>Pausa automatica</li><li>Ripristino sfondo</li></ul>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+            <h3>Orologio e playlist</h3>
+            <p>Un orologio da sovrapporre al desktop, con stili pronti, e playlist che cambiano sfondo a rotazione.</p>
+            <ul class="feature-list"><li>Orologio</li><li>Stili pronti</li><li>Cambio automatico</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section" id="download">
+      <div class="wrap">
+        <div class="download-panel reveal">
+          <div class="download-copy">
+            <p class="label"><span class="status-dot"></span>Disponibile · Build 0.5.6</p>
+            <h2>Provalo sul tuo desktop.</h2>
+            <p class="lead">Pacchetto per Windows 10 e 11 a 64 bit. Estrai lo ZIP e avvia l'eseguibile: <b>mpv.exe</b> deve restare nella stessa cartella.</p>
+            <div class="download-actions">
+              <a class="button button-primary" href="downloads/LucerWallpaper-v0.5.6.zip" download>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+                Scarica per Windows
+              </a>
+              <span class="download-meta">Lucer Wallpaper 0.5.6 · Archivio ZIP · circa 47 MB</span>
+            </div>
+          </div>
+          <dl class="download-specs">
+            <div><dt>Pacchetto</dt><dd>Windows · x64</dd></div>
+            <div><dt>Compatibilità</dt><dd>Windows 10 / 11</dd></div>
+            <div><dt>Contenuto</dt><dd>EXE, MPV, README</dd></div>
+            <div><dt>Versione</dt><dd>0.5.6</dd></div>
+          </dl>
+        </div>
+
+        <ol class="steps reveal">
+          <li><span class="step-number">1</span><div><b>Estrai tutti i file</b><p>Non separare lucer-wallpaper.exe e mpv.exe.</p></div></li>
+          <li><span class="step-number">2</span><div><b>Avvia l'app</b><p>Doppio clic su lucer-wallpaper.exe.</p></div></li>
+          <li><span class="step-number">3</span><div><b>Personalizza</b><p>Trascina un video, una GIF o un'immagine.</p></div></li>
+        </ol>
+
+        <p class="notice reveal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg>
+          <span>L'eseguibile non è firmato digitalmente, quindi Windows potrebbe mostrare l'avviso “Windows ha protetto il PC”. Leggi le istruzioni incluse nel pacchetto prima di procedere.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- PROGETTI -->
+    <section class="section section-alt" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="label">03 — Progetti</p>
+          <div class="section-head-grid">
+            <h2>Altre idee.<br><span class="text-muted">Altri mondi.</span></h2>
+            <p class="lead">Lucer Studio è anche uno spazio per sperimentare con il game development e creare esperienze interattive.</p>
+          </div>
+        </div>
+        <article class="project-card reveal">
+          <div class="project-info">
+            <div class="project-label"><span>Videogioco · Voxel sandbox</span><span class="status-pill"><i></i>In sviluppo</span></div>
+            <h3>Voxela</h3>
+            <p>Un mondo voxel da esplorare e modellare, con la natura e la costruzione al centro dell'esperienza.</p>
+          </div>
+          <div class="project-bottom">
+            <div class="tags"><span>Esplorazione</span><span>Costruzione</span><span>Voxel world</span></div>
+            <button class="button button-secondary button-small" type="button" data-open-project>Scopri il progetto</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="section" id="studio">
+      <div class="wrap studio-layout">
+        <div class="reveal">
+          <p class="label">04 — Lo studio</p>
+          <h2>Costruiamo quello che<br><span class="text-muted">vorremmo usare.</span></h2>
+        </div>
+        <div class="studio-right reveal">
+          <p class="studio-lead">Lucer Studio è un progetto indipendente dedicato alla creazione di software e videogiochi.</p>
+          <p>Partiamo da un'idea concreta, la trasformiamo in un prodotto e la miglioriamo attraverso test, tentativi e attenzione ai dettagli. Ogni progetto ha una propria identità, ma nasce dalla stessa curiosità per la tecnologia.</p>
+          <ul class="values">
+            <li><span>01</span><b>Ideare</b><small>Partire da una necessità reale.</small></li>
+            <li><span>02</span><b>Creare</b><small>Trasformare le idee in software.</small></li>
+            <li><span>03</span><b>Migliorare</b><small>Curare ogni iterazione.</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand-block">
+        <a class="brand" href="#top" aria-label="Lucer Studio, torna all'inizio">
+          <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 44 44"><rect x="2" y="2" width="40" height="40" rx="11"/><path d="M18 13.5 31 22 18 30.5Z"/></svg></span>
+          <span class="brand-name">Lucer <span>Studio</span></span>
+        </a>
+        <p>Software desktop e sviluppo di videogiochi indipendenti.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigazione secondaria">
+        <a href="#app">Prodotto</a><a href="#features">Funzionalità</a><a href="#download">Download</a><a href="#projects">Progetti</a><a href="#studio">Studio</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Lucer Studio. Tutti i diritti riservati.</span>
+      <a href="#top">Torna su ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Chiudi" data-close-modal>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <p class="label">Progetto di gioco · In sviluppo</p>
+      <h2 id="project-modal-title">Voxela</h2>
+      <p>Un progetto sandbox voxel incentrato sull'esplorazione, la costruzione e gli ambienti naturali. Il gioco è in sviluppo: dettagli e funzionalità potranno cambiare durante il percorso.</p>
+      <div class="tags"><span>Voxel world</span><span>Esplorazione</span><span>Costruzione</span></div>
+    </div>
+  </div>
+</body>
+</html>

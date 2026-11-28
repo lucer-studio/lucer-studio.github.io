@@ -1,0 +1,8 @@
+# Testo normalizzato a LF nel repository (evita diff sporchi tra Windows e CI).
+* text=auto eol=lf
+
+# Binari
+*.zip binary
+*.png binary
+*.jpg binary
+*.ico binary
