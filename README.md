@@ -2,7 +2,7 @@
 
 Sito vetrina statico di **Lucer Studio** con la pagina prodotto di **Lucer Wallpaper**.
 
-- URL: <https://KQ118.github.io/lucer-studio/>
+- URL: <https://lucer-studio.github.io/>
 - Hosting: GitHub Pages (deploy automatico a ogni push su `main`)
 - Nessun build step: solo HTML, CSS e JavaScript
 
@@ -35,24 +35,27 @@ In GitHub: **Settings > Pages > Build and deployment > Source: GitHub Actions**.
 
 ## Download dell'app
 
-Il pacchetto ZIP **non** e' versionato (vedi `.gitignore`): va caricato come
-asset di una Release GitHub con lo stesso nome usato dal sito.
+L'installer **non** e' versionato (vedi `.gitignore`): va caricato come asset di
+una Release GitHub. Il nome del file e' fisso, cosi' il link non cambia mai.
 
 1. **Releases > Draft a new release**
 2. Tag: `v0.5.6` (titolo: `Lucer Wallpaper 0.5.6`)
-3. Allega `LucerWallpaper-v0.5.6.zip`
+3. Allega `LucerWallpaper-Setup.exe` (prodotto da `setup.bat`)
 4. Pubblica
 
-Il pulsante "Scarica per Windows" in locale usa `downloads/LucerWallpaper-v0.5.6.zip`
+Il pulsante "Scarica per Windows" in locale usa `downloads/LucerWallpaper-Setup.exe`
 (cosi' l'anteprima sul PC funziona). Alla pubblicazione va sostituito con l'URL
-della Release:
+"ultima release", valido per tutte le versioni:
 
 ```
-https://github.com/KQ118/lucer-studio/releases/download/v0.5.6/LucerWallpaper-v0.5.6.zip
+https://github.com/lucer-studio/lucer-studio.github.io/releases/latest/download/LucerWallpaper-Setup.exe
 ```
 
-Quando esce una nuova versione, aggiorna tag, link in `index.html` e la riga
-"Build" nella sezione Download.
+Quando esce una nuova versione basta caricare il nuovo setup nella nuova Release
+e aggiornare la riga "Build" nella sezione Download: il link resta lo stesso.
+
+La versione portatile (ZIP, con `portable.txt`) resta un'opzione secondaria e si
+crea con `dist.bat` nel progetto dell'app.
 
 ## Personalizzazione
 
