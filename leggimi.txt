@@ -36,7 +36,7 @@ PRODUCT_NAME. Il nome dello studio resta separato: LUCER STUDIO.
 
 APP DESKTOP PRESENTATA
 Il sito distribuisce solo l'installer LucerWallpaper-Setup.exe (Lucer Wallpaper
-0.5.6 per Windows 10/11 64-bit): menu Start, disinstallatore, avvio con Windows
+1.1.0 per Windows 10/11 64-bit): menu Start, disinstallatore, avvio con Windows
 opzionale, mpv incluso. La versione portatile (ZIP) si crea con dist.bat nel
 progetto dell'app e non e' linkata dal sito.
 

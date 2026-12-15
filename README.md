@@ -39,7 +39,7 @@ L'installer **non** e' versionato (vedi `.gitignore`): va caricato come asset di
 una Release GitHub. Il nome del file e' fisso, cosi' il link non cambia mai.
 
 1. **Releases > Draft a new release**
-2. Tag: `v0.5.6` (titolo: `Lucer Wallpaper 0.5.6`)
+2. Tag: `v1.1.0` (titolo: `Lucer Wallpaper 1.1.0`)
 3. Allega `LucerWallpaper-Setup.exe` (prodotto da `setup.bat`)
 4. Pubblica
 
