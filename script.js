@@ -1,92 +1,53 @@
-// Nome del prodotto mostrato nel sito (l'app si chiama ormai Lucer Wallpaper).
-const PRODUCT_NAME = 'Lucer Wallpaper';
-
-document.querySelectorAll('[data-product-name]').forEach((element) => {
-  element.textContent = PRODUCT_NAME;
+const $=s=>document.querySelector(s);
+const menu=$('#menu'), nav=$('#nav');
+function expand(on){
+  menu.setAttribute('aria-expanded',String(on));
+  nav.classList.toggle('open',on);
+}
+menu.onclick=()=>expand(!nav.classList.contains('open'));
+nav.onclick=()=>expand(false);
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && nav.classList.contains('open')){expand(false);menu.focus()}
 });
 
-// Schermata d'apertura: si dissolve da sola (animazione CSS) oppure al primo
-// clic/tasto. Finché è visibile la pagina non scorre.
-const splash = document.querySelector('#splash');
-const splashTimers = [];
-
-function finishSplash(skip) {
-  document.body.classList.remove('is-loading');
-  if (!splash) return;
-  if (skip) splash.classList.add('is-skipped');
-  splashTimers.forEach((timer) => clearTimeout(timer));
-  window.setTimeout(() => splash.remove(), skip ? 400 : 0);
+const clock=$('.clock'), toggle=$('#toggle');
+function tick(){
+  const now=new Date();
+  $('time').textContent=now.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+  $('#date').textContent=now.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
+  $('#year').textContent=now.getFullYear();
 }
-
-if (splash) {
-  document.body.classList.add('is-loading');
-  splash.addEventListener('click', () => finishSplash(true));
-  document.addEventListener('keydown', () => finishSplash(true), { once: true });
-  // La dissolvenza CSS parte a 2,7 s e dura 0,7 s: qui si toglie il blocco.
-  splashTimers.push(window.setTimeout(() => finishSplash(false), 3400));
+tick();
+setInterval(tick,15000);
+toggle.onclick=()=>{
+  clock.hidden=!clock.hidden;
+  toggle.setAttribute('aria-pressed',String(!clock.hidden));
+};
+const sky=$('#sky'),choices=document.querySelectorAll('.choices button');
+let active=0, timer;
+function render(){
+  const scale=Math.min(1.6,window.devicePixelRatio||1,2200/sky.clientWidth);
+  sky.width=Math.round(sky.clientWidth*scale);
+  sky.height=Math.round(sky.clientHeight*scale);
+  landscape(sky,active);
 }
-
-const menuToggle = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#navigation');
-
-menuToggle?.addEventListener('click', () => {
-  const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
-  menuToggle.setAttribute('aria-expanded', String(!expanded));
-  menuToggle.setAttribute('aria-label', expanded ? 'Apri menu' : 'Chiudi menu');
-  navigation?.classList.toggle('is-open', !expanded);
+choices.forEach((button,index)=>{
+  landscape(button.querySelector('canvas'),index);
+  button.onclick=()=>{
+    active=index;
+    choices.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    $('#scene').textContent=button.getAttribute('aria-label');
+    render();
+  };
 });
+render();
+window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(render,150)});
+document.querySelectorAll('.art canvas').forEach((el,i)=>landscape(el,[0,1,2,2][i]));
 
-navigation?.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    navigation.classList.remove('is-open');
-    menuToggle?.setAttribute('aria-expanded', 'false');
-    menuToggle?.setAttribute('aria-label', 'Apri menu');
-  });
-});
-
-const modal = document.querySelector('#project-modal');
-const openProjectButton = document.querySelector('[data-open-project]');
-const closeModalItems = document.querySelectorAll('[data-close-modal]');
-const closeModalButton = document.querySelector('.modal-close');
-let previouslyFocused = null;
-
-function openProjectModal() {
-  if (!modal) return;
-  previouslyFocused = document.activeElement;
-  modal.classList.add('is-open');
-  modal.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-  closeModalButton?.focus();
-}
-
-function closeProjectModal() {
-  if (!modal) return;
-  modal.classList.remove('is-open');
-  modal.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = '';
-  previouslyFocused?.focus();
-}
-
-openProjectButton?.addEventListener('click', openProjectModal);
-closeModalItems.forEach((item) => item.addEventListener('click', closeProjectModal));
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && modal?.classList.contains('is-open')) closeProjectModal();
-});
-
-const revealItems = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const observer = new IntersectionObserver((entries, currentObserver) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        currentObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
-  revealItems.forEach((element) => observer.observe(element));
-} else {
-  revealItems.forEach((element) => element.classList.add('is-visible'));
-}
-
-const yearElement = document.querySelector('#year');
-if (yearElement) yearElement.textContent = String(new Date().getFullYear());
+// Il link permanente funziona anche se GitHub limita le richieste API.
+fetch('https://api.github.com/repos/lucer-studio/lucer-studio.github.io/releases/latest')
+  .then(res=>res.ok?res.json():null)
+  .then(data=>{
+    const file=data?.assets?.find(a=>a.name==='LucerWallpaper-Setup.exe');
+    if(file) $('#build').textContent=data.tag_name+' · '+Math.round(file.size/1048576)+' MB · mpv incluso';
+  }).catch(()=>{});
