@@ -103,3 +103,9 @@ small{font-size:12px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 @media(max-width:365px){.clock{top:55%}.stage{min-height:850px}.panel{padding:24px 12px}.cta{padding:13px 15px}}
+
+.release-link{width:fit-content;flex-wrap:wrap;line-height:1.6}
+.release-link:hover{text-decoration:underline;text-underline-offset:4px}
+.changes{border-top:1px solid var(--line);padding:clamp(48px,6vw,86px) 0}
+.changes h3{margin:0 0 10px}
+.changes article{border-left:2px solid #ac8cf5;padding-left:20px}
