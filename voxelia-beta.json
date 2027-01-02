@@ -1,7 +1,7 @@
 {
-  "Build": 1,
-  "Version": "1.6.0-beta.1",
-  "Bytes": 204289948,
-  "Sha256": "f7c86f4850f192cb76c7ac22e7560b9ac40ca1dbd56c9f560c67828f71a65e4f",
-  "GameHash": "1b5d121cc63d86538f94507d13d57ae2070846cf5ab2bfa3eec358a6172d424c"
+  "Build": 2,
+  "Version": "1.6.0-beta.2",
+  "Bytes": 207481118,
+  "Sha256": "44b4ea7bf8630e39ebaa3bf50eb946d126c98b5962ea8d4ae3a21b1123d61f90",
+  "GameHash": "073A96AAE9CF1F89E3E8DCE62ACFAA9CED0FB9C14F76DD5346B536E42A2AB042"
 }
